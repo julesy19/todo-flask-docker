@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  todo-db:
+    image: postgres:13
+    environment:
+      POSTGRES_USER: monuser
+      POSTGRES_PASSWORD: monmotdepasse
+      POSTGRES_DB: mabase
+    ports:
+      - "5432:5432"
+
+  todo-flask:
+    build: .
+    depends_on:
+      - todo-db
+    ports:
+      - "5000:5000"
