@@ -17,3 +17,6 @@ CMD ["bash", "./wait-for-db.sh", "todo-db", "5432", "python", "run.py"]
 # Ok  merci pour tous 
 
 
+# Bonjour tout le monde 
+# comment vous saviez ca 
+# top !0 
