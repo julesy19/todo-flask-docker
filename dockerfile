@@ -14,4 +14,6 @@ EXPOSE 5000
 
 CMD ["bash", "./wait-for-db.sh", "todo-db", "5432", "python", "run.py"]
 
+# Ok  merci pour tous 
+
 
